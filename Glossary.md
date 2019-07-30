@@ -12,6 +12,7 @@ The linked `JS Bin` code examples work best in Chrome or Firefox.
 ### properties
 
 ### object property value shorthand
+[Run this](https://jsbin.com/vuyocad/edit?js,console)
 ```js
 const name = "ben"
 const diet = "anything"
