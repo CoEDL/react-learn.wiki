@@ -53,7 +53,7 @@ let fruits = ["mangosteen", "rambutan", "durian"]
 Notice some differences between Object and Array notation? Objects have `key`:`value` data pairs and are wrapped in curly brackets `{ }`. Arrays are lists of comma separated values wrapped in square brackets `[ ]`. 
 
 
-*Functions* are special kinds of objects that ... do stuff. They can accept arguments/parameters, and can return values. Here's an example of a function that does an addition of the two input values it receives. 
+*Functions* are special kinds of objects that ... do stuff. They can accept values as arguments (also known as parameters), and can _return_ values. Here's an example of a function that does an addition of the two input values it receives. 
 
 ```js
 
