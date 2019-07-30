@@ -44,7 +44,7 @@ let person = {
 }
 ```
 
-*Arrays* are series of data, for some reason fruits are commonly used in giving examples of arrays. In the spirit of this tradition:
+*Arrays* are series of data. For some reason, fruits are commonly used in giving examples of arrays, so in the spirit of this tradition:
 
 ```js
 let fruits = ["mangosteen", "rambutan", "durian"]
