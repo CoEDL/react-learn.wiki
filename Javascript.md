@@ -32,7 +32,7 @@ Javascript has this fun thing where you can do math with numbers and strings tha
 ```js
 let a = 1;
 let b = "9";
-let c = a + b; // now z will be "19" (a string, not a number)
+let c = a + b; // now c will be "19" (a string, not a number)
 ```
 
 *Objects* are collections of data that have a key:value format. Here's an example:
