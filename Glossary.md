@@ -19,7 +19,7 @@ person = {name, diet}
 ```
 
 ### object spread
-This is a concise way to clone an object, particularly handy when you want a copy of an object, but change one of its properties. 
+This is a concise way to clone an object, particularly handy when you want a copy of an object, but change one or more of its properties. 
 
 ```js
 const person = {
