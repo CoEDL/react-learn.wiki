@@ -21,17 +21,17 @@ person = {name, diet}
 ### object spread
 This is a concise way to clone an object, particularly handy when you want a copy of an object, but change one of its properties. 
 
-```is
-
-const item = {
-  id: 'ben',
-  location: 'beach'
+```js
+const person = {
+  name: "ben",
+  location: "beach",
+  diet: "cabbage"
 }
 
-const newItem = { ...item, location: "bush" }
+const newPerson = { ...person, diet: "bananas" }
 
-console.log(item)
-console.log(newItem)
+console.log(person)
+console.log(newPerson)
 ```
 
 ### synchronous, asynchronous
