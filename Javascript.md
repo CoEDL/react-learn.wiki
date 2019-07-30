@@ -50,7 +50,7 @@ let person = {
 let fruits = ["mangosteen", "rambutan", "durian"]
 ```
 
-Notice the difference between Object and Array notation? Objects have key:value data pairs and are wrapped in curly brackets. Arrays are comma separated single values wrapped in square brackets. 
+Notice some differences between Object and Array notation? Objects have `key`:`value` data pairs and are wrapped in curly brackets `{ }`. Arrays are lists of comma separated values wrapped in square brackets `[ ]`. 
 
 
 *Functions* are special kinds of objects that ... do stuff. They can accept arguments/parameters, and can return values. Here's an example of a function that does an addition of the two input values it receives. 
@@ -74,7 +74,6 @@ addValues(1,2)
 *Classes* are templates that can include default data and functions! For example we might want a "Pet" object, with properties of "species", "name", "maintenance", and some functions such as "nextFeedingTime()". Each *instance* of this class has the individual attributes of the particular pet and the class methods/functions. 
 
 The main thing to consider for classes is that instances of classes inherit their parent's properties and functions by using the "extends" syntax. We'll see this in React when we make our own code that extends React's Components. More on this soon...
-
 
 
 
