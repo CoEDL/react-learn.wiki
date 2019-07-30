@@ -33,5 +33,6 @@ const newPerson = { ...person, diet: "bananas" }
 console.log(person)
 console.log(newPerson)
 ```
+[Run this](https://jsbin.com/miqisur/edit?js,console)
 
 ### synchronous, asynchronous
