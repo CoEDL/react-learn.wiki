@@ -1,4 +1,7 @@
-Terms that need to be explained.. 
+# Terms that need to be explained.
+
+The linked `JS Bin` code examples work best in Chrome or Firefox.
+
 
 ### component
 
