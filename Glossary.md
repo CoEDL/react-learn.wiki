@@ -1,22 +1,37 @@
 Terms that need to be explained.. 
 
-component
+### component
 
-state
+### state
 
-props
+### props
 
-properties
+### properties
 
-### property value shorthand
+### object property value shorthand
 ```js
-let name = "ben"
-let diet = "anything"
+const name = "ben"
+const diet = "anything"
 // regular way
 let person = {"name":name, "diet":diet}
 // shorthand way
-let person = {name, diet}
-
+person = {name, diet}
 ```
 
-synchronous, asynchronous
+### object spread
+This is a concise way to clone an object, particularly handy when you want a copy of an object, but change one of its properties. 
+
+```is
+
+const item = {
+  id: 'ben',
+  location: 'beach'
+}
+
+const newItem = { ...item, location: "bush" }
+
+console.log(item)
+console.log(newItem)
+```
+
+### synchronous, asynchronous
