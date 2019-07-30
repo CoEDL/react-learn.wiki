@@ -19,10 +19,11 @@ const diet = "anything"
 let person = {"name":name, "diet":diet}
 // shorthand way
 person = {name, diet}
+console.log(person)
 ```
 
 ### object spread
-This is a concise way to clone an object, particularly handy when you want a copy of an object, but change one or more of its properties. 
+This is a concise way to clone an object, particularly handy when you want a copy of an object, but change one or more of its properties. [Run this](https://jsbin.com/miqisur/edit?js,console)
 
 ```js
 const person = {
@@ -36,6 +37,5 @@ const newPerson = { ...person, diet: "bananas" }
 console.log(person)
 console.log(newPerson)
 ```
-[Run this](https://jsbin.com/miqisur/edit?js,console)
 
 ### synchronous, asynchronous
