@@ -1,7 +1,5 @@
 # Welcome to the react-learn wiki
 
-Here's some handy information and links.
-
 Start with the [[Javascript]] page in the wiki for quick coverage of Javascript basics, and look in the [[Glossary]] wiki page for definitions of some of the jargon.
 
 Here are some step by step introductions, mini workshops:
