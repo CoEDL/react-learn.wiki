@@ -87,7 +87,7 @@ class Pet {
 const dog1 = new Pet("puppy")
 
 ```
-This code defines a "Pet" class, then creates an instance of Pet with a starting value for the pet's name as  "puppy". The new instance is stored as dog1 so we can refer to elsewhere.
+This code defines a "Pet" class, then creates an instance of Pet with a starting value for the pet's name as  "puppy". The new instance is stored as dog1 so we can refer to elsewhere.  
 [Run this code on JS Bin](https://jsbin.com/ratanux/edit?js,console)
 
 The main thing to consider for classes is that instances of classes inherit their parent's properties and functions by using the "extends" syntax. We'll see this in React when we make our own code that extends React's Components. More on this soon...
