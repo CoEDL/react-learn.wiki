@@ -19,7 +19,7 @@
 brew install node
 ```
 
-4. When it looks like its done, check that node and npm installed OK by running these commands. You should see some version numbers, e.g. `v10.15.3`.
+4. When it looks like it's done, check that node and npm installed OK by running these commands. You should see some version numbers, e.g. `v10.15.3`.
 ```
 node -v
 npm -v
