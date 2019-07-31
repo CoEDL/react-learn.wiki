@@ -8,4 +8,6 @@ Start with the *Javascript* page in the wiki for quick coverage of Javascript ba
 
 [An article about the mindset of learning React. No code here.](https://medium.com/@benbrewerbowman/how-to-learn-reactjs-for-2019-7e33e60eb3d7)
 
-[For later, starting a PWA](https://alligator.io/react/react-progressive-web-apps/)
+[For later, starting a PWA.](https://alligator.io/react/react-progressive-web-apps/)
+
+[Alligator has loads of articles about building specific things.](https://alligator.io/react/)
