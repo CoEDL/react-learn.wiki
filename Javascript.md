@@ -2,6 +2,16 @@
 
 # Javascript... so popular and yet??
 
+* [Introduction](#introduction)
+* [Variables](#variables)
+* [Numbers and strings](#numbers-and-strings)
+* [Objects, properties and Arrays](#objects-properties-and-arrays)
+* [Functions](#functions)
+* [Arrow functions](#arrow-functions)
+* [Classes](#classes)
+
+## Introduction
+
 It's been around a long time, and comes in and out of fashion. Seems like there's a new Javascript framework out each week. For the most part they come and go, some linger longer.
 
 Fun fact: Javascript was created in 1995 at Netscape (showing your age if you know what Netscape is/was)
@@ -11,9 +21,11 @@ Javascript's syntax is based on Java and C, but its like the wild child of two u
 
 Some of the Javascript jargon that we will encounter are variables, numbers, strings, objects, arrays, functions and classes.
 
+
 ---
 
-### Variables
+
+## Variables
 
 Variables are named placeholders for data. Upon creation, a variable can be constant or changeable.
 
@@ -31,11 +43,10 @@ myBag = "tomatoes"
 ```
 
 
-
-
 ---
 
-### Numbers and strings
+
+## Numbers and strings
 
 *Numbers* are types of numerical data that can include decimals, for example
 
@@ -59,11 +70,13 @@ const b = "9";
 const c = a + b; // now c will be "19" (a string, not a number)
 ```
 
+
 ---
 
-### Objects and Arrays
 
-*Objects* are collections of data that have a key:value format. Here's an example:
+## Objects, properties and Arrays
+
+*Objects* are collections of data that have a key:value format. The data items are referred to as "properties". Here's an example of a person *object* that has two *properties*, name and drives:
 
 ```js
 const person = {
@@ -72,7 +85,7 @@ const person = {
 }
 ```
 
-Arrays are series of data. For some reason, fruits are commonly used in giving examples of arrays, so in the spirit of this tradition:
+*Arrays* are series of data. For some reason, fruits are commonly used in giving examples of arrays, so in the spirit of this tradition:
 
 ```js
 const fruits = ["mangosteen", "rambutan", "durian"]
@@ -80,9 +93,13 @@ const fruits = ["mangosteen", "rambutan", "durian"]
 
 Notice some differences between Object and Array notation? Objects have `key`:`value` data pairs and are wrapped in curly brackets `{ }`. Arrays are lists of comma separated values wrapped in square brackets `[ ]`.
 
+For great (too much?) detail about Objects and properties, try [this Codeburst article](https://codeburst.io/javascript-essentials-objects-56373a1a6bfb).
+
+
 ---
 
-### Functions
+
+## Functions
 
 Functions are special kinds of objects that ... do stuff. They can accept values as arguments (also known as parameters), and can _return_ values. Return means that the result of the function gets handed back (returned) to whatever triggered (aka called) the function.
 
@@ -103,9 +120,16 @@ const result = addValues(1,2)
 
 [Run this example on JS Bin](https://jsbin.com/pejokur/edit?js,console)
 
+
+### Arrow functions
+
+Fat arrow functions are shorter ways of writing functions, and have some neat magic powers.
+
+
 ---
 
-### Classes
+
+## Classes
 
 Classes are templates that can include default data and functions! For example we might want a "Pet" object, with properties of "species", "name", "maintenance", and some functions such as "nextFeedingTime()". Each *instance* of this class has the individual attributes of the particular pet and the class methods/functions.
 

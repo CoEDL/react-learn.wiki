@@ -16,8 +16,6 @@ Coming soon
   * properties
   * synchronous, asynchronous
 
----
-
 
 ---
 
@@ -55,6 +53,13 @@ export default App
 
 See the workshop on components for full examples and detailed description of the differences between functional and stateful components. TODO hasn't been written yet, watch this space.
 
+
+---
+
+
+### objects and properties
+
+[This Codeburst article](https://codeburst.io/javascript-essentials-objects-56373a1a6bfb) covers objects and properties. From this article, "objects are just like objects in real life. They have properties, sometimes can do things and often extend another object."
 
 ---
 
