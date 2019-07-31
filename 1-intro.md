@@ -11,7 +11,7 @@
 
 1. First we need to install Homebrew, it is a package manager that we use to install other programs. Go to the Homebrew site [https://brew.sh](https://brew.sh) and copy the line of code from the Install Homebrew section.
 
-2. Open a Terminal window, paste the line you just copied and press `Return`. Follow the prompts to continue the installation.
+2. Open a [[Terminal|Glossary#terminal]] window, paste the line you just copied and press `Return`. Follow the prompts to continue the installation.
 
 3. Then install Node by running this in the terminal (*running* means copy the line below, paste it into terminal, press Return) :
 
