@@ -7,6 +7,7 @@ After reading the article, have a look at the [[Javascript]] page in the wiki fo
 Here are some step by step introductory, mini workshops, intended for people with no prior experience with React:
 - [[Workshop 1|1-intro]] Intro to the tech and tools required to do React things, and using `create-react-app` to get an app template.
 - [[Workshop 2|2-jsx]] Changing the default. What are all those files? JSX? And showing variables and object data in the app.
+- [[Workshop 3|3-components]] Start using components and props.
 - More workshops coming soon...
 
 ---
