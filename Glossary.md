@@ -1,15 +1,12 @@
+BTW, the linked `JS Bin` code examples work best in Chrome or Firefox, not so good in Safari.
+
 # Terms that need to be explained.
 
-The linked `JS Bin` code examples work best in Chrome or Firefox.
+component
+state
+props
+properties
 
-
-### component
-
-### state
-
-### props
-
-### properties
 
 ### object property value shorthand
 [Run this](https://jsbin.com/vuyocad/edit?js,console)
@@ -52,3 +49,8 @@ This paragraph tag has an *attribute* named *class* which has a *value* of *impo
 <p class="important">some content</p>
 ```
 
+### terminal
+
+When you use an application like Word, you are using a "graphical user interface (GUI)" to do stuff to your data via menus and buttons. Another way of doing stuff with your data is by running programs that don't have a GUI, via a terminal, also known as a command line or command prompt. For Mac, there's a command line program in your `Applications` folder, called `Terminal`. To get a command line program on Windows, type `command` or `cmd` into the search field in your taskbar. Then, click or tap on the Command Prompt result.
+
+Note: When you start your terminal, it will display a `$` or `>` sign at the start of the line. Hence, when you see something like `$ blah blah blah` in the workshop steps, you don’t need to type the `$` sign, just type the words in the instruction that follow it.
