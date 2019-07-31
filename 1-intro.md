@@ -1,7 +1,7 @@
 # Intro to React
 
-- What's so great about React?
-- Comparisons with other systems?
+- TODO: write something about what's so great about React?
+- Also TODO: Comparisons with other systems?
 
 ---
 
