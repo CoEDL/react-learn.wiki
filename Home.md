@@ -5,7 +5,7 @@ Start with the [[Javascript]] page in the wiki for quick coverage of Javascript 
 Here are some step by step introductions, mini workshops:
 - [[Workshop 1|1-intro]] Intro to the tech and tools required to do React things, and using `create-react-app` to get an app template.
 - [[Workshop 2|2-jsx]] Changing the default. What are all those files? JSX? And showing variables and object data in the app.
-- coming soon...
+- More workshops coming soon...
 
 ---
 
