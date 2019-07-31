@@ -59,14 +59,14 @@ See the workshop on components for full examples and detailed description of the
 
 ### objects and properties
 
-See the [[Javascript]] page for a basic introduction to Objects, and try [this Codeburst article](https://codeburst.io/javascript-essentials-objects-56373a1a6bfb) for more detailed coverage of objects and properties. From this article, "objects are just like objects in real life. They have properties, sometimes can do things and often extend another object."
+See the [[Javascript|Javascript#objects-properties-and-arrays]] page for a basic introduction to Objects, and try [this Codeburst article](https://codeburst.io/javascript-essentials-objects-56373a1a6bfb) for more detailed coverage of objects and properties. From this article, "objects are just like objects in real life. They have properties, sometimes can do things and often extend another object."
 
 ---
 
 
 ### object property value shorthand
 
-This is a concise way to set an object's properties (see the [[Javascript|Javascript#objects-properties-and-arrays] page for more details about objects), that can be used when you have the property value in a variable named the same as the property key.
+This is a concise way to set an object's properties, that can be used when you have the property value in a variable named the same as the property key.
 [Run this in JS Bin](https://jsbin.com/vuyocad/edit?js,console)
 
 ```js
