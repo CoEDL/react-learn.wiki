@@ -4,6 +4,7 @@ Table of Contents
 
   * [command](#command)
   * [components](#components)
+  * [objects and properties](#objects-and-properties)
   * [object property value shorthand](#object-property-value-shorthand)
   * [object spread](#object-spread)
   * [tag](#tag)
@@ -13,7 +14,6 @@ Coming soon
 
   * state
   * props
-  * properties
   * synchronous, asynchronous
 
 
