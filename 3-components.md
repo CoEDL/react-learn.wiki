@@ -137,3 +137,9 @@ function App() {
 }
 export default App
 ```
+
+
+### Further reading
+
+[More detail about different types of components.](
+https://itnext.io/react-component-class-vs-stateless-component-e3797c7d23ab?gi=989241743452)

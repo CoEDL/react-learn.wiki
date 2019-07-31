@@ -1,5 +1,3 @@
-BTW, the linked `JS Bin` code examples work best in Chrome or Firefox, not so good in Safari.
-
 Table of Contents
 
   * [command](#command)
@@ -16,6 +14,7 @@ Coming soon
   * props
   * synchronous, asynchronous
 
+BTW, the linked `JS Bin` code examples work best in Chrome or Firefox, not so good in Safari.
 
 ---
 
