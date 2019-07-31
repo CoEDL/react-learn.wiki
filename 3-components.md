@@ -1,4 +1,4 @@
-# Components
+# Components and props
 
 Components are the building blocks of React apps, and they come in a few different flavours.
 
