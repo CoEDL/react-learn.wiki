@@ -2,7 +2,7 @@
 
 ## File structure
 
-If you don't have a code editor, install one (see the tools wiki page).
+If you don't have a code editor, install one (see the [[Tools]] wiki page for more info about editors).
 
 Then open the project in the editor. You should see some folders and files:
 - `node_modules` is where React and the other Javascript libraries are
@@ -65,11 +65,32 @@ The `App.js` file is a *component*, a fundamental building block of React. It is
 
 After reading that article, let's change the JSX in our App.js file to practise displaying data.
 
-Inside the `App()` function, define a new *variable* (check the [[Javascript]] wiki page for more information about variables) and give it a value. (This code snippet is just showing these few lines from the whole file.)
+Inside the `App()` function, define a new *variable* with some *string* value (check the [[Javascript]] wiki page for more information about variables and strings) and give it a value. (This code snippet is just showing these few lines from the whole file.)
 
 ```jsx
 function App() {
-  const name = "ben"
+  const name = "me"
   return (
   ...
 ```
+
+Now, replace the hard-coded name in the `header` *tag* to use the variable we just made. Remember from the article above, to use a variable in JSX we wrap the variable in curly brackets, e.g. `{name}`. Here's the full code. Save and review in the browser.
+
+```jsx
+import React from 'react';
+import './App.css';
+
+function App() {
+  const name = "me"
+  return (
+    <div className="App">
+      <header className="App-header">
+        {name}
+      </header>
+    </div>
+  );
+}
+
+export default App;
+```
+

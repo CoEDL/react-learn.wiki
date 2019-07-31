@@ -40,3 +40,15 @@ console.log(newPerson)
 ```
 
 ### synchronous, asynchronous
+
+### tag
+A tag is a bit of HTML code that provides structure to content. Tags are (generally) written in matching pairs of opening and closing parts, and they can have extra *attributes* and *values*. Here's an example of a paragraph tag.
+```html
+<p>some content goes between the tags</p>
+```
+
+This paragraph tag has an *attribute* named *class* which has a *value* of *important*.
+```html
+<p class="important">some content</p>
+```
+
