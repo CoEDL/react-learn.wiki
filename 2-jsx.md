@@ -30,7 +30,9 @@ Then open the project in the editor. You should see some folders and files:
 └── yarn.lock
 ```
 
-### Edit the contente
+---
+
+## Exercise 1. Edit the contents
 
 So, as the app suggests (have a look at the browser again), open the `App.js` file in your editor.
 
@@ -57,7 +59,7 @@ Save the file and go back to the browser to see the change.
 
 ---
 
-## JSX
+## Exercise 2. Introducing JSX
 
 The `App.js` file is a *component*, a fundamental building block of React. It is an odd mix of Javascript and HTML-looking code. This mashup of code is known as `JSX`.
 
@@ -74,7 +76,7 @@ function App() {
   ...
 ```
 
-Now, replace the hard-coded name in the `header` *tag* to use the variable we just made. Remember from the article above, to use a variable in JSX we wrap the variable in curly brackets, e.g. `{name}`. Here's the full code. Save and review in the browser.
+Now, replace the hard-coded name in the `header` *tag* to use the variable we just made. Remember from the article above, to use a variable in JSX we wrap the variable in curly brackets, e.g. `{name}`. Save and review in the browser.
 
 ```jsx
 import React from 'react';
@@ -94,3 +96,44 @@ function App() {
 export default App;
 ```
 
+---
+
+## Exercise 3. JSX object
+
+Let's replace the single variable with an object, and show two object properties. Delete the name variable and create an object instead:
+
+```js
+const person = {
+  name: 'Ben',
+  loc: 'the beach'
+}
+```
+
+Now in the header, delete the name variable and show the object's name and age values instead.
+
+```js
+<h1>I'm {person.name}, find me at {person.loc}.</h1>
+```
+
+Here's the full code.
+
+```jsx
+import React from 'react';
+import './App.css';
+
+function App() {
+  const person = {
+    name: 'Ben',
+    loc: 'the beach'
+  }
+  return (
+    <div className="App">
+      <header className="App-header">
+        <h1>I'm {person.name}, find me at {person.loc}.</h1>
+      </header>
+    </div>
+  );
+}
+
+export default App;
+```
