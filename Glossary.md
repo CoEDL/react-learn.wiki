@@ -62,7 +62,7 @@ See the workshop on components for full examples and detailed description of the
 ### object property value shorthand
 
 This is a concise way to set an object's properties (see the [[Javascript]] page for more details about objects), that can be used when you have the property value in a variable named the same as the property key.
-[Run this](https://jsbin.com/vuyocad/edit?js,console)
+[Run this in JS Bin](https://jsbin.com/vuyocad/edit?js,console)
 
 ```js
 const name = "ben"
@@ -80,7 +80,7 @@ console.log(person)
 
 ### object spread
 This is a concise way to clone an object, particularly handy when you want a copy of an object, but change one or more of its properties.
-[Run this](https://jsbin.com/miqisur/edit?js,console)
+[Run this in JS Bin](https://jsbin.com/miqisur/edit?js,console)
 
 ```js
 const person = {
