@@ -17,13 +17,13 @@ Some of the Javascript jargon that we will encounter are variables, numbers, str
 
 Variables are named placeholders for data. Upon creation, a variable can be constant or changeable.
 
-In this example, we define a variable called `myBox` and put a value of "apple" in it. The `const` word indicates that the variable's value won't change after it is created.
+In this example, we define a variable called `myBox` and put a value of "apple" in it. The `const` word indicates that the variable's value won't change after it is created, it will be constant.
 
 ```js
 const myBox = "apple"
 ```
 
-In this example, a changable variable is created, its value is first set to "banana", then changed to "tomatoes".
+In this example, a changable variable is created. The `let` word is used so we know the variable can be changed. Its value is first set to "banana", then changed to "tomatoes".
 
 ```js
 let myBag = "banana"
