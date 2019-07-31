@@ -1,6 +1,6 @@
-## Let's play with changing the default app
+# Let's play with changing the default app
 
-### File structure
+## File structure
 
 If you don't have a code editor, install one (see the tools wiki page).
 
@@ -55,6 +55,7 @@ export default App;
 
 Save the file and go back to the browser to see the change.
 
+---
 
 ## JSX
 

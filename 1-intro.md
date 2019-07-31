@@ -1,7 +1,4 @@
-# Week 1
-
-
-## Intro to React
+# Intro to React
 
 - What's so great about React?
 - Comparisons with other systems?
