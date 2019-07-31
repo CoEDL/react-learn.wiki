@@ -67,15 +67,18 @@ function addValues(value1, value2) {
 
 ```
 
-To use this function, somewhere else in the code we would do something like the following, the expected result being the number `3`.
+To use this function, somewhere else in the code we would do something like the following, the expected result being the number `3`.  
+[Run this example on JS Bin](https://jsbin.com/pejokur/edit?js,console)
 
 ```js
 const result = addValues(1,2)
 ```
 
-[Run this example on JS Bin](https://jsbin.com/pejokur/edit?js,console)
 
 *Classes* are templates that can include default data and functions! For example we might want a "Pet" object, with properties of "species", "name", "maintenance", and some functions such as "nextFeedingTime()". Each *instance* of this class has the individual attributes of the particular pet and the class methods/functions. 
+
+The following code defines a "Pet" class, then creates an instance of Pet with a starting value for the pet's name as  "puppy". The new instance is stored as dog1 so we can refer to elsewhere.  
+[Run this code on JS Bin](https://jsbin.com/ratanux/edit?js,console)
 
 ```js
 class Pet {
@@ -87,7 +90,5 @@ class Pet {
 const dog1 = new Pet("puppy")
 
 ```
-This code defines a "Pet" class, then creates an instance of Pet with a starting value for the pet's name as  "puppy". The new instance is stored as dog1 so we can refer to elsewhere.  
-[Run this code on JS Bin](https://jsbin.com/ratanux/edit?js,console)
 
 The main thing to consider for classes is that instances of classes inherit their parent's properties and functions by using the "extends" syntax. We'll see this in React when we make our own code that extends React's Components. More on this soon...
