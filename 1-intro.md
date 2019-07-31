@@ -1,4 +1,4 @@
-# Intro to React
+# Introduction to React
 
 - TODO: write something about what's so great about React?
 - Also TODO: Comparisons with other systems?
