@@ -25,7 +25,7 @@ node -v
 npm -v
 ```
 
-5. Set yourself as an owner of ~/.npm directory and /usr/local/lib/node_modules directory:
+5. Set yourself as an owner of your `~/.npm` and `/usr/local/lib/node_modules` directories by running these two commands. You'll be asked for your computer user account password:
 ```
 sudo chown -R $(whoami) ~/.npm
 sudo chown -R $(whoami) /usr/local/lib/node_modules
