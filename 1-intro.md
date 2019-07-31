@@ -13,7 +13,7 @@
 
 2. Open a Terminal window, paste the line you just copied and press `Return`. Follow the prompts to continue the installation.
 
-3. Then install Node by running (copy, paste, press Return) this in the terminal:
+3. Then install Node by running (*running* means copy, paste, press Return) this in the terminal:
 
 ```sh
 brew install node
