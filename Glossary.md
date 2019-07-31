@@ -1,15 +1,30 @@
 BTW, the linked `JS Bin` code examples work best in Chrome or Firefox, not so good in Safari.
 
-# Terms that need to be explained.
+Table of Contents
+
+  * [command](#command)
+  * [components](#components)
+  * [object property value shorthand](#object-property-value-shorthand)
+  * [object spread](#object-spread)
+  * [tag](#tag)
+  * [terminal](#terminal)
+
+Coming soon
+
+  * state
+  * props
+  * properties
+  * synchronous, asynchronous
+
+---
 
 
-state
+---
 
-props
+### command
 
-properties
+A command is an instruction that is used to control a computer program/script/application. The command is typically typed into a terminal.
 
-synchronous, asynchronous
 
 ---
 
