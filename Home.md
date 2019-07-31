@@ -26,3 +26,5 @@ For later:
 [Starting a PWA](https://alligator.io/react/react-progressive-web-apps/)
 
 [Higher order components](https://www.robinwieruch.de/gentle-introduction-higher-order-components/)
+
+[Showing Array data](https://alligator.io/react/rendering-arrays-in-react/)

@@ -143,3 +143,5 @@ export default App
 
 [More detail about different types of components.](
 https://itnext.io/react-component-class-vs-stateless-component-e3797c7d23ab?gi=989241743452)
+
+[Functional components](https://scrimba.com/p/p7P5Hd/c4eWZu8)
