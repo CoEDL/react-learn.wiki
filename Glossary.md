@@ -2,15 +2,51 @@ BTW, the linked `JS Bin` code examples work best in Chrome or Firefox, not so go
 
 # Terms that need to be explained.
 
-component
+
 state
+
 props
+
 properties
+
+synchronous, asynchronous
+
+---
+
+
+### components
+
+Components are the building blocks of React apps, they are classes that might have data inputs and are rendered to create UI elements.
+
+Here's an example of a simple "functional" component, written in concise fat-arrow style.
+
+```
+const Name = () => <h1>Ben</h1>
+```
+
+Here's another example, this is a "class" or "stateful" component.
+
+```
+import React, { Component } from 'react'
+class App extends Component {
+  render = () => {
+    return (
+      <div>Ben</div>
+    )
+  }
+}
+export default App
+```
+
+See the workshop on components for full examples and detailed description of the differences between functional and stateful components. TODO hasn't been written yet, watch this space.
+
+
+---
 
 
 ### object property value shorthand
 
-This is a concise way to set an object's properties (see the [[Javascript]] page for more details about objects), that can be used when you have the property value in a variable named the same as the property key.  
+This is a concise way to set an object's properties (see the [[Javascript]] page for more details about objects), that can be used when you have the property value in a variable named the same as the property key.
 [Run this](https://jsbin.com/vuyocad/edit?js,console)
 
 ```js
@@ -23,8 +59,12 @@ person = {name, diet}
 console.log(person)
 ```
 
+
+---
+
+
 ### object spread
-This is a concise way to clone an object, particularly handy when you want a copy of an object, but change one or more of its properties.  
+This is a concise way to clone an object, particularly handy when you want a copy of an object, but change one or more of its properties.
 [Run this](https://jsbin.com/miqisur/edit?js,console)
 
 ```js
@@ -40,7 +80,9 @@ console.log(person)
 console.log(newPerson)
 ```
 
-### synchronous, asynchronous
+
+---
+
 
 ### tag
 A tag is a bit of HTML code that provides structure to content. Tags are (generally) written in matching pairs of opening and closing parts, and they can have extra *attributes* and *values*. Here's an example of a paragraph tag.
@@ -52,6 +94,10 @@ This paragraph tag has an *attribute* named *class* which has a *value* of *impo
 ```html
 <p class="important">some content</p>
 ```
+
+
+---
+
 
 ### terminal
 
