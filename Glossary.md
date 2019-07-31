@@ -9,7 +9,10 @@ properties
 
 
 ### object property value shorthand
+
+This is a concise way to set an object's properties (see the [[Javascript]] page for more details about objects), that can be used when you have the property value in a variable named the same as the property key.  
 [Run this](https://jsbin.com/vuyocad/edit?js,console)
+
 ```js
 const name = "ben"
 const diet = "anything"
