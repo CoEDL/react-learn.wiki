@@ -38,7 +38,7 @@ sudo chown -R $(whoami) /usr/local/lib/node_modules
 
 1. Download the Windows LTS installer from the [Node](https://nodejs.org/en/download/) web site.
 
-2. Run the installer (the `node-vxxx.msi` file you downloaded in the previous step.) It may require administrator privileges.
+2. Run the installer (the `node-vxxx.msi` file you downloaded in the previous step.) It may require your computer's administrator privileges.
 
 3. Follow the prompts in the installer, accept the license agreement, click the OK/Next button as required and accept the default installation settings.
 

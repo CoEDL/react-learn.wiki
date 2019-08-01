@@ -2,6 +2,7 @@ Table of Contents
 
   * [command](#command)
   * [components](#components)
+  * [node and npm](#node-and-npm)
   * [objects and properties](#objects-and-properties)
   * [object property value shorthand](#object-property-value-shorthand)
   * [object spread](#object-spread)
@@ -52,6 +53,20 @@ export default App
 
 See the workshop on components for full examples and detailed description of the differences between functional and stateful components. TODO hasn't been written yet, watch this space.
 
+
+---
+
+### node and npm
+
+In the early days, Javascript scripts could only run in browsers. The browser provided the environment in which the scripts could be "interpreted". There was no ability to run the scripts either on a server, or directly on a computer. This limited the use of Javascript programs to "front-end" or "client-side" apps in a browser.
+
+Node.js is an environment that enables Javascript scripts to be run out of the browser, either on a server or directly on a computer as a standalone application. Node interprets the scripts using a system called "V8 Javascript Engine", the same engine used by Google Chrome.
+
+Node also provides a system of using code libraries (aka modules or packages) which can be combined to build the functionality of an application. These packages can be tiny things that might do something as minor as checking to see if a list of data is sorted, through to tools which can help build apps, such as React.
+
+Because there are so many packages out there, other tools are used to manage which are used per project, and the dependencies of those packages, all the way down. NPM is one of these package managers.
+
+Node and npm used in the building stage of making React apps by providing access to the modules that provide interface functionality, data connectivity, etc, and providing development functionality including the server in which we preview our React app.
 
 ---
 
