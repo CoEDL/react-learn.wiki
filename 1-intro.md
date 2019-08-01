@@ -13,13 +13,13 @@
 
 2. Open a [[Terminal|Glossary#terminal]] window, paste the line you just copied and press `Return`. Follow the prompts to continue the installation.
 
-3. Then install Node by running this in the terminal (*running* means copy the line below, paste it into terminal, press Return) :
+3. Then install Node by running the following command in the terminal. (*Run* means copy the line below, paste it into terminal, press Return.)
 
 ```sh
 brew install node
 ```
 
-4. When it looks like it's done, check that node and npm installed OK by running these commands. You should see some version numbers, e.g. `v10.15.3`.
+4. When it looks like it's done, check that node and npm installed OK by running these commands. You should see some version numbers, e.g. `v10.15.3`.  Do them one line at a time.
 ```
 node -v
 npm -v
@@ -31,9 +31,32 @@ sudo chown -R $(whoami) ~/.npm
 sudo chown -R $(whoami) /usr/local/lib/node_modules
 ```
 
+6. Ready to go!
+
+
 ### For Windows
 
-anyone?
+1. Download the Windows LTS installer from the [Node](https://nodejs.org/en/download/) web site.
+
+2. Run the installer (the `node-vxxx.msi` file you downloaded in the previous step.) It may require administrator privileges.
+
+3. Follow the prompts in the installer, accept the license agreement, click the OK/Next button as required and accept the default installation settings.
+
+4. When it looks like its done, open the `Command Prompt` [[terminal|Glossary#terminal]]. Verify the installation has succeeded, by running the following commands to check the version number of node and npm. *Run* means copy the line below, paste it into terminal, press Return. Do them one line at a time.
+
+```
+node -v
+npm -v
+```
+
+5. Run this command in the terminal to update the version of npm that the Node installer provided.
+
+```
+npm install npm --global
+```
+
+6. Ready to go!
+
 
 ---
 
