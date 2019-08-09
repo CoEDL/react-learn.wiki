@@ -9,17 +9,17 @@
 
 ### For OSX
 
-1. First we need to install Homebrew, it is a package manager that we use to install other programs. Go to the Homebrew site [https://brew.sh](https://brew.sh) and copy the line of code from the Install Homebrew section.
+1. Homebrew is a program that we use to install other programs. Go to the Homebrew site [https://brew.sh](https://brew.sh) and copy the line of code from the *Install Homebrew* section.
 
 2. Open a [[Terminal|Glossary#terminal]] window, paste the line you just copied and press `Return`. Follow the prompts to continue the installation.
 
-3. Then install Node by running the following command in the terminal. (*Run* means copy the line below, paste it into terminal, press Return.)
+3. Install Node by running the following command in the terminal. (*Run* means copy the line below, paste it into terminal, press Return.) Installing Node also installs npm, a package manager specifically of Javascript packages used by Node.
 
 ```sh
 brew install node
 ```
 
-4. When it looks like it's done, check that node and npm installed OK by running these commands. You should see some version numbers, e.g. `v10.15.3`.  Do them one line at a time.
+4. When it looks like it's done, check that Node and npm installed OK by running these commands. You should see some version numbers, e.g. `v10.15.3`.  Do them one line at a time.
 ```
 node -v
 npm -v
@@ -31,7 +31,13 @@ sudo chown -R $(whoami) ~/.npm
 sudo chown -R $(whoami) /usr/local/lib/node_modules
 ```
 
-6. Ready to go!
+6. Install `Yarn`, another package manager!
+
+```
+brew install yarn
+```
+
+7. Ready to go!
 
 
 ### For Windows
@@ -54,8 +60,9 @@ npm -v
 ```
 npm install npm --global
 ```
+6. Install *yarn*, another package manager, by downloading the installer from the [Yarn site](https://yarnpkg.com/lang/en/docs/install/#windows-stable). Follow the prompts to install it.
 
-6. Ready to go!
+7. Ready to go!
 
 
 ---

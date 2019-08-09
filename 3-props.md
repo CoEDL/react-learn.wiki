@@ -5,7 +5,7 @@ Components are the building blocks of React apps, and they come in a few differe
 Let's change the app around to demostrate some of the modularity that components give us, and introduce techniques of "passing" data into components via "props".
 
 
-### 1. Create a new component
+## 1. Create a new component
 
 Create a new file in the `src` folder of the app project, call it `Name.js` open it in your editor, copy the code below into the file and save it.
 
@@ -25,7 +25,7 @@ export default Name
 ```
 
 
-### 2. Import the component into App.js
+## 2. Import the component into App.js
 
 Edit `App.js` and add an instruction to the top section of the file to import our new Name component. Notice that we import the Name component using a relative path from the current file. Use  `./` as path for the current directory.
 
@@ -38,7 +38,7 @@ import './App.css'
 ...
 ```
 
-### 3. Using the new component
+## 3. Using the new component
 
 Now the `Name` component is imported, it can be used in the `App` component.
 
@@ -69,7 +69,7 @@ export default App
 
 Save it, and look at the results in the browser. Your app should now have the word "me" showing. To recap, the App component uses the Name component, which has the "me" word in it.
 
-### 4. Component props
+## 4. Component props
 
 Let's make the Name component more practical by specifying the person's name when we use it, rather than hard-coding "me" into the component. To do this, we will start using properties, or `props`.
 
@@ -116,7 +116,7 @@ export default Name
 
 Now check that everything is saved, and view the result in the browser. Whatever you set the firtName prop to should have passed into the Name component, and returned to be displayed.
 
-5. Modularity
+## 5. Modularity
 
 Try adding another Name element to the App component with a different prop value, to see how the passed in value is used.
 
@@ -138,10 +138,9 @@ function App() {
 export default App
 ```
 
+---
 
-### Further reading
+# Next up
 
-[More detail about different types of components.](
-https://itnext.io/react-component-class-vs-stateless-component-e3797c7d23ab?gi=989241743452)
+So far we have been using "Functional" components. In the next workshop, we'll use Class components.
 
-[Functional components](https://scrimba.com/p/p7P5Hd/c4eWZu8)
