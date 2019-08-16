@@ -8,7 +8,9 @@ Here are some step-by-step introductory, mini workshops, intended for people wit
 - [[Workshop 1|1-intro]] Intro to the tech and tools required to do React things, and using `create-react-app` to get an app template.
 - [[Workshop 2|2-jsx]] Changing the default. What are all those files? JSX? And showing variables and object data in the app.
 - [[Workshop 3|3-props]] Start using components and props.
-- TODO A workshop about state and stateful components.
+- [[Workshop 4|4-class-components]] A workshop about state and stateful components.
+- [[Workshop 5|5-input]] Reading user input from a text field.
+- [[Workshop 6|6-api]] Reading data from an API.
 - More workshops coming soon...
 
 ---
