@@ -3,17 +3,15 @@
 
 1) Make the app, cd into it.
 
-`code .` will open the project in Visual Studio Code, don't do this if you don't have VS Code installed.
-
-`yarn start` will launch the project in a browser.
-
 ```
 npx create-react-app react-axios
 cd react-axios
 code .
 yarn start
 ```
+`code .` will open the project in Visual Studio Code, don't do this if you don't have VS Code installed.
 
+`yarn start` will launch the project in a browser.
 
 2) Clear out unused files
 
@@ -36,7 +34,7 @@ yarn add axios
 - Create a state object, with a property to hold the API data
 - Use the `componentDidMount` lifecycle hook to make the API call, using axios
 - For a successful axios request, update the state items property
-- in the render method, loop over the items using Javascript map
+- in the render method, loop over the items using Javascript map and display
 
 
 ```
