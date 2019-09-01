@@ -10,7 +10,8 @@ Here are some step-by-step introductory, mini workshops, intended for people wit
 - [[Workshop 3|3-props]] Start using components and props.
 - [[Workshop 4|4-class-components]] A workshop about state and stateful components.
 - [[Workshop 5|5-input]] Reading user input from a text field.
-- [[Workshop 6|6-api]] Reading data from an API.
+- [[Workshop 6a|6a-api]] Reading data from an API.
+- [[Workshop 6b|6b-api-cors]] How to read API data from another server in development.
 - More workshops coming soon...
 
 ---
