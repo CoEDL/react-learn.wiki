@@ -1,5 +1,10 @@
 # Dealing with CORS
 
+
+TODO: be more verbose 
+
+---
+
 Add proxy to package.json. Match the URL to the part of the API service you want to use.
 
 
